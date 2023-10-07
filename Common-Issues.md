@@ -1,1 +1,0 @@
-"There's no UI in the main menu" - Turn around physically, without using controllers
