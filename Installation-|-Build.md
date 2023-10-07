@@ -1,5 +1,9 @@
 ## Installation
 
+### Requirements
+- A copy of the latest version of ULTRAKILL (doesn't matter which one)
+- Any SteamVR compatible PC & headset.
+
 Video tutorial [here](https://www.youtube.com/watch?v=FcTysn8jwFQ) (@guesty5060 you're welcome) (might already be outdated, see text guide)
 
 The text version:
@@ -20,7 +24,8 @@ The text version:
 2. Open SteamVR. Now ULTRAKILL should show up in there.
 
 ## Building from source
-### Requirements:
+
+### Requirements
 - Visual Studio 2022 (edition doesn't matter)
 - C# Module.
 
