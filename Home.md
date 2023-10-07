@@ -1,1 +1,1 @@
-This is VRTRAKILL's wiki.
+Here you might find answers to all your questions
