@@ -1,5 +1,3 @@
-**The list may get updated at any time without notice.**
-
 #### Your gun is too big (or "twice the size of your head"):
    - If you have SteamVR world size enabled - disable it. If you set your weapon position to the middle/to the left - set it to the right.
 #### On Valve Index you move too slowly and can't jump normally:
