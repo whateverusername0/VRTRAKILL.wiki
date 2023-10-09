@@ -11,6 +11,7 @@
 #### OverflowException when launching the game:
    - Get an already patched version of globalgamemanagers from [releases](https://github.com/whateverusername0/VRTRAKILL/releases) and paste it in your ULTRAKILL_Data folder, after that delete the VRPatcher from BepInEx/patchers
 #### Literally any other problem, or recommendations to fixing them yourself:
-   - If you have other mods enabled (like ultraballing, middle finger or sniper rifle), try disabling/removing them and see if things work.
+   - Since the mod "converts" vr controller presses to **real keyboard** ones, the VRTRAKILL window should be **always** active (or focused/on top).
+   - If you have other mods enabled (e.g. UltraFunGuns, ULTRATWEAKER, etc.), try disabling/removing them and see if things work.
    - Commonly used mods that break the game:
    - - ULTRATWEAKER - breaks the final ranking screen, softlocking the game.
