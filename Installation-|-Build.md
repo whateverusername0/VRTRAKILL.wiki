@@ -6,7 +6,7 @@
 
 Video tutorial [here](https://www.youtube.com/watch?v=FcTysn8jwFQ) (@guesty5060 you're welcome) (might already be outdated, see text guide)
 
-The text version:
+### The process
 1. Make a copy of ULTRAKILL so you can safely mod that version without affecting your normal game:  
    1.1 Locate ULTRAKILL in your Steam library (or wherever you store it)  
    1.2 RMB -> Manage -> Browse local files  
@@ -31,7 +31,7 @@ The text version:
 
 Video tutorial [here](https://www.youtube.com/watch?v=h1rS-p7aFFo)
 
-The text version:
+### The process
 1. Download VRTRAKILL source code (as zip file from [master branch](https://github.com/whateverusername0/VRTRAKILL/archive/refs/heads/master.zip) or from [releases](https://github.com/whateverusername0/VRTRAKILL/releases))  
 2. Open the solution file (.sln)
 3. In the Plugin project:
