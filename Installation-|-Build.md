@@ -11,7 +11,7 @@ Video tutorial [here](https://www.youtube.com/watch?v=FcTysn8jwFQ) (@guesty5060 
    1.1 Locate ULTRAKILL in your Steam library (or wherever you store it)  
    1.2 RMB -> Manage -> Browse local files  
    1.3 Make a copy of the ULTRAKILL folder and put it somewhere  
-2. Get & Install [latest stable BepInEx 5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.21) that **matches your CPU architecture** into the new ULTRAKILL folder using [their guide](https://github.com/BepInEx/BepInEx/wiki/Installation). Make sure to run BepInEx'ed ULTRAKILL at least once so it can generate needed folders & files.
+2. Get & Install [latest stable BepInEx 5](https://github.com/BepInEx/BepInEx/releases/latest) that **matches your CPU architecture** into the new ULTRAKILL folder using [their guide](https://github.com/BepInEx/BepInEx/wiki/Installation). Make sure to run BepInEx'ed ULTRAKILL at least once so it can generate needed folders & files.
 3. Download one of [releases](https://github.com/whateverusername0/VRTRAKILL/releases), unarchive and merge both ULTRAKILL folders.
 4. Run it once, wait for the error message "*unable to find config file, generating a new one*" to appear in the console then exit.
 5. Go to BepInEx/plugins/VRTRAKILL, open VRTRAKILL_Config.json and set your preferences there. **Make sure you have the same keybinds both in config and in ULTRAKILL**.
